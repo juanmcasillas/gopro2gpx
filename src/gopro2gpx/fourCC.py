@@ -422,6 +422,14 @@ labels = {
 		"GRAV": LabelEmpty,  # GRAvity Vector
 		"DISP": LabelEmpty,  # Disparity track (360 modes)
 
+		# MAX2
+		"MNOR": LabelEmpty,  # Magnetic north vector
+		"OCNF": LabelEmpty,  # Confidence in MNOR
+
+		# Mission 1
+		"EVTG": LabelEmpty,  # Exposure value target
+		"GPDP": LabelEmpty,  # Internal camera health data
+
 		# gopro 11
 		"GPS9": LabelGPS9,
 		
